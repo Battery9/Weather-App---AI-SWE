@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Weather App</h1>
+            <p>Check the weather anywhere in the world</p>
+        </header>
+
+        <div class="search-container">
+            <div class="search-box">
+                <input type="text" id="cityInput" placeholder="Enter city name...">
+                <button id="searchBtn">Search</button>
+            </div>
+            <button id="locationBtn" class="location-btn">Use My Location</button>
+        </div>
+
+        <div id="loading" class="loading hidden">Loading...</div>
+        <div id="error" class="error hidden"></div>
+
+        <div id="weatherCard" class="weather-card hidden">
+            <div class="weather-header">
+                <h2 id="cityName">City Name</h2>
+                <p id="currentDate">Date</p>
+            </div>
+            
+            <div class="weather-main">
+                <div class="temperature-section">
+                    <span id="temperature">--</span>
+                    <span class="unit">°C</span>
+                </div>
+                <div class="weather-icon" id="weatherIcon">☀️</div>
+                <p id="weatherDescription">--</p>
+            </div>
+
+            <div class="weather-details">
+                <div class="detail-item">
+                    <span class="detail-icon">💧</span>
+                    <span class="detail-label">Humidity</span>
+                    <span id="humidity">--%</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-icon">💨</span>
+                    <span class="detail-label">Wind Speed</span>
+                    <span id="windSpeed">-- km/h</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-icon">👁️</span>
+                    <span class="detail-label">Visibility</span>
+                    <span id="visibility">-- km</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-icon">🔽</span>
+                    <span class="detail-label">Pressure</span>
+                    <span id="pressure">-- hPa</span>
+                </div>
+            </div>
+        </div>
+
+        <div id="forecast" class="forecast hidden">
+            <h3>5-Day Forecast</h3>
+            <div id="forecastContainer" class="forecast-container"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
